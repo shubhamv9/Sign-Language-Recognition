@@ -1,0 +1,26 @@
+# Dataset
+ASL_Alphabet_Dataset/
+
+# Virtual environments
+venv/
+cnn_venv/
+.venv/
+env/
+
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Training artifacts
+*.keras
+*.pickle
+*.p
